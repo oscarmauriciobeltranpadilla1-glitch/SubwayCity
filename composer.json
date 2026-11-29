@@ -1,0 +1,17 @@
+{
+    "name": "usuario/juego20-11",
+    "description": "Ejercicio de autoload con PSR",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Usuario\\Juego2011\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Oscar18",
+            "email": "oscarmauricio.beltranpadilla.1@gmail.com"
+        }
+    ],
+    "require": {}
+}

@@ -1,6 +1,7 @@
 <?php
 
-require_once __DIR__ . '/SubwayCity.php';
+namespace Model;
+use Model\SubwayCity;
 
 class Tricky extends SubwayCity
 {

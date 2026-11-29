@@ -1,10 +1,14 @@
 <?php
 
-require_once __DIR__ . '/../model/Fresh.php';
-require_once __DIR__ . '/../model/Jake.php';
-require_once __DIR__ . '/../model/Tricky.php';
+namespace Controller;
+use view\vistaSubwayCity;
+use Model\SubwayCity;
+use Model\Fresh;
+use Model\Jake;
+Use Model\Tricky;
 
-class SubwayCityController
+
+class Subway
 {
     public function obtenerPersonajes(): array
     {
@@ -39,9 +43,14 @@ class SubwayCityController
         ];
     }
 
-    public function mostrarVista(): void
+    public function demostrar(): void
     {
         $personajes = $this->obtenerPersonajes();
-        require_once __DIR__ . '/../view/vistaSubwayCity.php';
+        $vista = new vistaSubwayCity();
+
+        foreach ($personajes as $personaje) {
+            $vista -> mostrarSubwayCity($personaje);
+            $vista -> mostrarSeparador();
+        }
     }
 }
